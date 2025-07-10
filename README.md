@@ -153,7 +153,7 @@ This handler does two things:
 1. For resource creation or modification, it adds the authenticated user's identity as the `owner` in that resource's metadata. This ensures that we can filter resources based on user identity.
 2. It returns a filter dictionary that enforces access control on all operations (create, read, update, delete) on the resource, so only the owner can access it.
 
-This means that even if a user has a valid JWT tokena and obtains another user's thread ID, they cannot:
+This means that even if a user has a valid JWT token and obtains another user's thread ID, they cannot:
 
 - View the thread's messages
 - Add messages to the thread
