@@ -16,7 +16,7 @@ class Configuration:
     # these values can be pre-set when you
     # create assistants (https://langchain-ai.github.io/langgraph/cloud/how-tos/configuration_cloud/)
     # and when you invoke the graph
-    model: str = "anthropic:claude-3-5-haiku-latest"
+    model: str = "deepseek:deepseek-chat"
 
     @classmethod
     def from_runnable_config(

@@ -1,0 +1,11 @@
+{
+    "dependencies": ["./"],
+    "graphs": {
+        "gui_agent": "./graph.py:get_graph"
+    },
+    "env": ".env",
+    "auth": {
+        "path": "src/security/auth.py:auth",
+        "disable_studio_auth": "false"
+    }
+}

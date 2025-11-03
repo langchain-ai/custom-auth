@@ -6,7 +6,7 @@ from datetime import timedelta
 import httpx
 import jwt
 from jwt.exceptions import InvalidTokenError
-from langgraph_sdk import Auth
+from langgraph_sdk.auth import is_studio_user, Auth
 
 SUPABASE_URL = os.environ["SUPABASE_URL"]
 SUPABASE_SERVICE_KEY = os.environ["SUPABASE_SERVICE_KEY"]
@@ -68,6 +68,8 @@ async def add_owner(
     value: dict,
 ):
     """Add the owner to the resource metadata and return filters."""
+    if is_studio_user(ctx.user):
+        return {}
     filters = {"owner": ctx.user.identity}
     metadata = value.setdefault("metadata", {})
     metadata.update(filters)

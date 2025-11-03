@@ -1,0 +1,16 @@
+{
+    "mcpServers": {
+        "time": {
+            "transport": "streamable_http",
+            "url": "https://mcp.api-inference.modelscope.net/a77778cb846b42/mcp"
+        },
+        "12306-mcp": {
+            "transport": "streamable_http",
+            "url": "https://mcp.api-inference.modelscope.net/e94f131caecb4b/mcp"
+        },
+        "amap-maps": {
+            "transport": "streamable_http",
+            "url": "https://mcp.api-inference.modelscope.net/4f9cf2d5b43142/mcp"
+        }
+    }
+}
